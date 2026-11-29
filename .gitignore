@@ -1,0 +1,9 @@
+node_modules/
+packaging/electron/dist/
+packaging/electron/out/
+*.exe
+*.msi
+*.apk
+.DS_Store
+__pycache__/
+*.pyc
